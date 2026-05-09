@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MÉTODOS DE ESTUDIO EN ECOLOGÍA MICROBIANA - UNIGUAJIRA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --n-blue: #00f3ff; --n-green: #39ff14; --n-purple: #bc13fe; --n-cyan: #00ffff;
+            --dark: #020205; --glass: rgba(0, 0, 0, 0.88);
+        }
+        body, html { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; background: var(--dark); color: white; scroll-behavior: smooth; overflow-x: hidden; }
+        
+        /* MUÑEQUITOS ANIMADOS */
+        .cartoon { position: fixed; z-index: 100; pointer-events: none; animation: float 6s infinite ease-in-out; filter: drop-shadow(0 0 10px white); }
+        @keyframes float { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-40px) rotate(10deg); } }
+
+        .section { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 80px 20px; background-attachment: fixed; background-size: cover; background-position: center; border-bottom: 2px solid rgba(255,255,255,0.1); }
+        
+        /* TUS IMÁGENES EMBEBIDAS (He usado las que me pasaste anteriormente) */
+        .f-intro { background-image: url('data:image/jpeg;base64,...'); } /* Aquí va la codificación de tus imágenes */
+        .f-micro { background-image: url('data:image/jpeg;base64,...'); }
+        .f-nature { background-image: url('data:image/jpeg;base64,...'); }
+        
+        .solid-green { background: #050a15; border-top: 5px solid var(--n-green); }
+        .solid-purple { background: #0d0510; border-top: 5px solid var(--n-purple); }
+
+        .glass { background: var(--glass); backdrop-filter: blur(15px); border: 2px solid var(--n-blue); border-radius: 35px; padding: 50px; max-width: 1100px; width: 100%; box-shadow: 0 0 50px rgba(0, 243, 255, 0.3); }
+        
+        h1 { font-family: 'Orbitron'; font-size: 2.8rem; color: var(--n-blue); text-shadow: 0 0 20px var(--n-blue); text-align: center; line-height: 1.2; margin-bottom: 20px; }
+        h2 { font-family: 'Orbitron'; color: var(--n-green); text-align: center; font-size: 1.8rem; margin: 40px 0 20px; text-transform: uppercase; }
+        .main-concept { border-left: 5px solid var(--n-cyan); padding-left: 20px; font-size: 1.15rem; line-height: 1.7; background: rgba(0,255,255,0.05); padding: 20px; border-radius: 0 15px 15px 0; margin-bottom: 30px; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .card { background: rgba(255,255,255,0.03); padding: 25px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); border-color: var(--n-blue); background: rgba(255,255,255,0.08); }
+        .card h3 { color: var(--n-cyan); margin-top: 0; font-family: 'Orbitron'; font-size: 1.1rem; border-bottom: 1px solid rgba(0,255,255,0.2); padding-bottom: 10px; }
+
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 10px; font-size: 0.95rem; line-height: 1.4; padding-left: 25px; position: relative; }
+        li::before { content: "⚡"; position: absolute; left: 0; color: var(--n-green); }
+
+        footer { background: #000; padding: 60px 20px; text-align: center; border-top: 5px solid var(--n-blue); }
+        .mail-link { color: var(--n-cyan); text-decoration: none; display: inline-block; margin: 10px; border: 1px solid rgba(0,255,255,0.3); padding: 10px 20px; border-radius: 50px; font-weight: 600; transition: 0.3s; }
+        .mail-link:hover { background: var(--n-cyan); color: black; box-shadow: 0 0 20px var(--n-cyan); }
+    </style>
+</head>
+<body>
+
+    <div class="cartoon" style="top:10%; left:5%; font-size:70px;">🧑‍🔬</div>
+    <div class="cartoon" style="top:25%; right:5%; font-size:55px; animation-delay:1s;">🧫</div>
+    <div class="cartoon" style="bottom:20%; left:3%; font-size:65px; animation-delay:2s;">🦠</div>
+    <div class="cartoon" style="bottom:10%; right:4%; font-size:60px;">🧪</div>
+
+    <section class="section f-intro">
+        <div class="glass">
+            <h1>MÉTODOS DE ESTUDIO EN ECOLOGÍA MICROBIANA</h1>
+            <div class="main-concept">
+                <strong>Concepto:</strong><br>
+                Los métodos de estudio en ecología microbiana son el conjunto de técnicas utilizadas para analizar los microorganismos presentes en diferentes ambientes naturales como suelos, agua, sedimentos, océanos o biofilms. Estos métodos permiten identificar microorganismos, estudiar su diversidad, conocer sus funciones metabólicas y entender cómo interactúan dentro de los ecosistemas. Debido a que gran parte de los microorganismos no puede cultivarse en laboratorio, la ecología microbiana moderna combina técnicas de cultivo, métodos microscópicos, herramientas moleculares y análisis de actividad metabólica para estudiar las comunidades microbianas directamente en la naturaleza.
+            </div>
+        </div>
+    </section>
+
+    <section class="section solid-green">
+        <div class="glass">
+            <h2>I. ANÁLISIS DE LAS COMUNIDADES MICROBIANAS BASADOS EN TÉCNICAS DE CULTIVO</h2>
+            <div class="main-concept">
+                <strong>Concepto:</strong><br>
+                Los métodos basados en técnicas de cultivo estudian microorganismos mediante su crecimiento en medios nutritivos dentro del laboratorio. Estas técnicas permiten aislar bacterias y analizar sus características fisiológicas, metabólicas y ecológicas. Aunque fueron las primeras herramientas utilizadas en microbiología, actualmente se reconoce que muchos microorganismos ambientales no pueden crecer bajo condiciones artificiales.
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Cultivos de enriquecimiento</h3>
+                    <ul>
+                        <li>Favorecen el crecimiento de microorganismos específicos.</li>
+                        <li>Se modifican nutrientes, temperatura, pH y oxígeno.</li>
+                        <li>Permiten aislar bacterias con metabolismos particulares.</li>
+                        <li>Son comunes en estudios ambientales.</li>
+                        <li>Ayudan a aumentar la población microbiana deseada.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Medios selectivos y diferenciales</h3>
+                    <ul>
+                        <li>Los selectivos inhiben ciertos microorganismos.</li>
+                        <li>Los diferenciales producen cambios visibles.</li>
+                        <li>Ayudan a identificar bacterias específicas.</li>
+                        <li>Se usan sustancias químicas inhibitorias.</li>
+                        <li>Permiten comparar actividades metabólicas.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Recuento de cultivables</h3>
+                    <ul>
+                        <li>Utiliza placas de cultivo y diluciones seriadas.</li>
+                        <li>Calcula unidades formadoras de colonias (UFC).</li>
+                        <li>Estima microorganismos viables.</li>
+                        <li>Puede usar el método de Número Más Probable (NMP).</li>
+                        <li>Solo detecta organismos cultivables.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Gran anomalía del recuento</h3>
+                    <ul>
+                        <li>Se observan más microorganismos al microscopio que en cultivo.</li>
+                        <li>Muchas bacterias no crecen en laboratorio.</li>
+                        <li>Evidenció limitaciones de los métodos clásicos.</li>
+                        <li>Impulsó técnicas moleculares modernas.</li>
+                        <li>Es fundamental en ecología microbiana.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Nuevos métodos de cultivo</h3>
+                    <ul>
+                        <li>Intentan reproducir condiciones naturales.</li>
+                        <li>Utilizan nutrientes específicos del ambiente.</li>
+                        <li>Favorecen microorganismos de crecimiento lento.</li>
+                        <li>Mejoran el cultivo de especies desconocidas.</li>
+                        <li>Reducen limitaciones del cultivo tradicional.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Cultivo de alto rendimiento</h3>
+                    <ul>
+                        <li>Usa microplacas y automatización.</li>
+                        <li>Evalúa muchas condiciones simultáneamente.</li>
+                        <li>Permite estudiar gran cantidad de microorganismos.</li>
+                        <li>Facilita aislamiento de especies nuevas.</li>
+                        <li>Incrementa rapidez y eficiencia experimental.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section f-micro">
+        <div class="glass" style="border-color: var(--n-purple);">
+            <h2>II. ANÁLISIS MICROSCÓPICO NO BASADOS EN TÉCNICAS DE CULTIVO</h2>
+            <div class="main-concept">
+                <strong>Concepto:</strong><br>
+                El análisis microscópico de comunidades microbianas no basados en técnicas de cultivo consiste en estudiar microorganismos directamente en muestras ambientales utilizando microscopía y colorantes especiales. Estas técnicas permiten observar microorganismos vivos o muertos, identificar grupos específicos y analizar su distribución dentro del ambiente sin necesidad de cultivarlos.
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Microscopía directa</h3>
+                    <ul>
+                        <li>Utiliza microscopios ópticos o electrónicos.</li>
+                        <li>Observa microorganismos directamente en muestras.</li>
+                        <li>Permite analizar forma y tamaño celular.</li>
+                        <li>Estudia distribución microbiana.</li>
+                        <li>Puede detectar células vivas y muitas.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Colorantes fluorescentes</h3>
+                    <ul>
+                        <li>Se unen al ADN o ARN celular.</li>
+                        <li>Emiten fluorescencia bajo ciertas luces.</li>
+                        <li>Permiten contar microorganismos.</li>
+                        <li>Diferencian células activas e inactivas.</li>
+                        <li>Mejoran visualización microscópica.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>FISH</h3>
+                    <ul>
+                        <li>Usa sondas fluorescentes de ácidos nucleicos.</li>
+                        <li>Reconoce secuencias específicas de ARN ribosomal.</li>
+                        <li>Identifica microorganismos específicos.</li>
+                        <li>Funciona directamente en muestras ambientales.</li>
+                        <li>Permite localizar células microbianas.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>CARD-FISH</h3>
+                    <ul>
+                        <li>Es una versión más sensible de FISH.</li>
+                        <li>Amplifica la señal fluorescente.</li>
+                        <li>Detecta microorganismos con baja actividad.</li>
+                        <li>Mejora visualización celular.</li>
+                        <li>Útil en muestras complejas.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Citometría de flujo</h3>
+                    <ul>
+                        <li>Analiza células individuales rápidamente.</li>
+                        <li>Usa haces de luz y fluorescencia.</li>
+                        <li>Cuenta microorganismos automáticamente.</li>
+                        <li>Clasifica poblaciones celulares.</li>
+                        <li>Mide tamaño y características celulares.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section solid-purple">
+        <div class="glass" style="border-color: var(--n-cyan);">
+            <h2>III. ANÁLISIS GENÉTICO NO BASADOS EN TÉCNICAS DE CULTIVO</h2>
+            <div class="main-concept">
+                <strong>Concepto:</strong><br>
+                El análisis genético de comunidades microbianas no basadas en técnicas de cultivo consiste en estudiar directamente el ADN y ARN de los microorganismos presentes en el ambiente sin necesidad de cultivarlos en laboratorio. Estas técnicas permitieron descubrir una enorme diversidad microbiana que antes era imposible de estudiar mediante métodos tradicionales.
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Extracción de ADN ambiental</h3>
+                    <ul>
+                        <li>Obtiene ADN directamente del ambiente.</li>
+                        <li>Se realiza en suelo, agua o sedimentos.</li>
+                        <li>Incluye microorganismos cultivables y no cultivables.</li>
+                        <li>Es el primer paso en análisis molecular.</li>
+                        <li>Permite estudiar comunidades completas.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>PCR</h3>
+                    <ul>
+                        <li>Amplifica fragmentos específicos de ADN.</li>
+                        <li>Produce millones de copias genéticas.</li>
+                        <li>Usa el gen 16S rRNA.</li>
+                        <li>Emplea ciclos de temperatura.</li>
+                        <li>Ayuda a identificar microorganismos.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Análisis filogenético</h3>
+                    <ul>
+                        <li>Compara secuencias genéticas.</li>
+                        <li>Utiliza genes ribosomales.</li>
+                        <li>Construye árboles evolutivos.</li>
+                        <li>Determina parentescos microbianos.</li>
+                        <li>Clasifica microorganismos.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Metagenómica</h3>
+                    <ul>
+                        <li>Analiza todo el ADN ambiental.</li>
+                        <li>Estudia comunidades completas.</li>
+                        <li>No requiere cultivo microbiano.</li>
+                        <li>Identifica funciones metabólicas.</li>
+                        <li>Descubre microorganismos desconocidos.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Ensamblaje de genomas</h3>
+                    <ul>
+                        <li>Une fragmentos pequeños de ADN.</li>
+                        <li>Reconstruye genomas microbianos.</li>
+                        <li>Usa herramientas bioinformáticas.</li>
+                        <li>Facilita estudio de especies desconocidas.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Secuenciación masiva</h3>
+                    <ul>
+                        <li>Obtiene millones de secuencias simultáneamente.</li>
+                        <li>Es rápida y de alto rendimiento.</li>
+                        <li>Analiza diversidad genética.</li>
+                        <li>Produce grandes volúmenes de datos.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Metatranscriptómica</h3>
+                    <ul>
+                        <li>Analiza ARN ambiental.</li>
+                        <li>Identifica genes activos.</li>
+                        <li>Refleja actividad metabólica real.</li>
+                        <li>Estudia expresión genética.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Metaproteómica</h3>
+                    <ul>
+                        <li>Analiza proteínas microbianas.</li>
+                        <li>Estudia funciones celulares activas.</li>
+                        <li>Identifica procesos metabólicos reales.</li>
+                        <li>Relaciona genes y proteínas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section f-nature">
+        <div class="glass">
+            <h2>IV. MEDICIÓN DE LA ACTIVIDAD MICROBIANA EN LA NATURALEZA</h2>
+            <div class="main-concept">
+                <strong>Concepto:</strong><br>
+                La medición de la actividad microbiana en la naturaleza busca determinar qué funciones metabólicas están realizando los microorganismos directamente en el ambiente. Estas técnicas permiten estudiar procesos biológicos reales dentro de ecosistemas naturales sin necesidad de alterar significativamente las condiciones ambientales.
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Medición de procesos metabólicos</h3>
+                    <ul>
+                        <li>Evalúa respiración microbiana.</li>
+                        <li>Mide producción de CO₂.</li>
+                        <li>Analiza consumo de oxígeno.</li>
+                        <li>Estudia fijación de nitrógeno.</li>
+                        <li>Detecta degradación de compuestos.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Uso de radioisótopos</h3>
+                    <ul>
+                        <li>Utiliza compuestos radiactivos.</li>
+                        <li>Rastrea nutrientes y metabolismo.</li>
+                        <li>Permite seguir procesos bioquímicos.</li>
+                        <li>Usa marcadores como carbono-14.</li>
+                        <li>Estudia actividad microbiana.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Autoradiografía</h3>
+                    <ul>
+                        <li>Detecta microorganismos activos.</li>
+                        <li>Usa sustancias radiactivas marcadas.</li>
+                        <li>Visualiza incorporación de compuestos.</li>
+                        <li>Identifica células metabólicamente activas.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Microsensores</h3>
+                    <ul>
+                        <li>Miden oxígeno, pH y sulfuro.</li>
+                        <li>Son dispositivos muy pequeños.</li>
+                        <li>Funcionan en biofilms y sedimentos.</li>
+                        <li>Detectan gradientes químicos.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Actividad microbiana in situ</h3>
+                    <ul>
+                        <li>Estudia microorganismos en condiciones naturales.</li>
+                        <li>Evita alterar el ecosistema.</li>
+                        <li>Analiza metabolismo real.</li>
+                        <li>Permite resultados más precisos.</li>
+                        <li>Evalúa funciones ecológicas directamente.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2 style="color:var(--n-blue); border:none;">PÁGINA CREADA POR:</h2>
+        <div>
+            <a href="mailto:dcvalanecia@uniguajira.edu.co" class="mail-link">dcvalanecia@uniguajira.edu.co</a>
+            <a href="mailto:josedavidamaya@uniguajira.edu.co" class="mail-link">josedavidamaya@uniguajira.edu.co</a>
+            <a href="mailto:mbanqueth@uniguajira.edu.co" class="mail-link">mbanqueth@uniguajira.edu.co</a>
+            <a href="mailto:yyance@uniguajira.edu.co" class="mail-link">yyance@uniguajira.edu.co</a>
+        </div>
+        <p style="margin-top: 40px; opacity: 0.6;">UNIVERSIDAD DE LA GUAJIRA - FACULTAD DE INGENIERÍA</p>
+    </footer>
+
+</body>
+</html>
